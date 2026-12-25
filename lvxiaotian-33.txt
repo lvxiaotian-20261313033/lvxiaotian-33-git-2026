@@ -1,0 +1,8 @@
+姓名：吕啸天（lvxiaotian）
+完整学号：20261313033
+班级：24wanggongA2
+专业：网络工程
+年级：2026
+
+GitHub 实验文件：lvxiaotian-33.txt
+项目：RHEL10 Git + GitHub 代码托管
